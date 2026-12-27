@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.2
+- The release `.info.yml` no longer has the `project` key: Drupal compared the version of this fork with the drupal.org project and reported an unsupported release.
+
 ## 2.0.1
 - Drupal 12 support: `drupal/core` and `core_version_requirement` are now `^11.2 || ^12`.
 - Synced with upstream `drupal/ckeditor_media_resize` 1.1.x (tip = tag 1.1.1, commit `1ce2eed`). The fork already carried that code, so this adds the upstream history as a merge parent and no upstream code changes.
