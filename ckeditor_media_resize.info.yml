@@ -7,3 +7,8 @@ dependencies:
   - drupal:ckeditor5
   - drupal:image
   - drupal:media_library
+
+# Information added by Vardot packaging on 2026-12-27. Without the project key, so that Drupal
+# does not compare this fork with the drupal.org project.
+version: '2.0.2'
+datestamp: 1798398581
